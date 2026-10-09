@@ -1,0 +1,108 @@
+@font-face {
+    font-family: "Inter";
+    src: url("../assets/fonts/Inter-4.1/InterVariable.ttf");
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #131B23;
+    margin: 0px;
+}
+
+.top-bar {
+    display: flex;
+    flex-direction: row;
+    margin: 0px;
+    padding: 0.75rem;
+    padding-left: 2rem;
+    padding-right: 2rem;
+    height: 3.25rem;
+    background-color: #33477E;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    align-items: center;
+    color: #DEE5E5;
+    font-family: "Inter";
+}
+
+.top-bar > * {
+    margin: 0px;
+    padding: 0px;
+}
+
+.top-bar .page-name {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-end;
+    gap: 0.25rem
+}
+
+.top-bar .page-name > * {
+    font-family: "Inter";
+    font-weight: normal;
+    padding: 0px;
+    margin: 0px;
+    text-decoration: none;
+}
+
+.top-bar .page-name .home-crumb {
+    font-size: 2rem;
+    color: #DEE5E5;
+}
+
+.top-bar .page-name .crumb {
+    color: #9fc395;
+    
+    padding-bottom: 0.25rem;
+}
+
+.top-bar .navigation {
+    margin-left: auto;
+    max-width: 7rem;
+}
+
+.top-bar .navigation > * {
+    text-decoration: none;
+    color: #DEE5E5;
+    font-family: "Inter";
+    font-size: x-large;
+    font-weight: light;
+}
+
+.outputs {
+    padding-inline: 0.75rem;
+    padding-block: 0.5rem;
+    border-radius: 8rem;
+    background-color: #0f376a;
+}
+
+.main-content {
+    display: flex;
+    flex-direction: column;
+    color: #DEE5E5;
+    font-family: "Inter";
+    padding-inline: 2rem;
+}
+
+.quiz-header, .exam-header {
+    font-weight: normal;
+}
+
+.quiz-container > div {
+    padding-inline: 2rem;
+}
+
+.quiz-container > div > span, .exam-container > div > span {
+    display: inline-flex;
+    max-width: 100%;
+}
+
+.quiz-container > div > span > img, .exam-container > div > span > img {
+    min-width: 0;
+    width: fit-content;
+    margin: 1rem;
+}

@@ -41,6 +41,12 @@ body {
     font-weight: normal;
     padding: 0px;
     margin: 0px;
+    text-decoration: none;
+}
+
+.top-bar .page-name .home-crumb {
+    font-size: 2rem;
+    color: #DEE5E5;
 }
 
 .top-bar .page-name .crumb {
@@ -52,6 +58,14 @@ body {
 .top-bar .navigation {
     margin-left: auto;
     max-width: 7rem;
+}
+
+.top-bar .navigation > * {
+    text-decoration: none;
+    color: #DEE5E5;
+    font-family: "Inter";
+    font-size: x-large;
+    font-weight: light;
 }
 
 .main-content {
@@ -193,84 +207,6 @@ body {
     height: auto;
     border-radius: 40px;
     corner-shape: squircle;
-}
-
-.quizzes {
-    padding: 0rem 2rem 0rem 2rem;
-    margin-top: -40rem;
-    animation: quizzes-transition linear;
-    animation-timeline: scroll();
-    animation-range: 30% 70%;
-    animation-fill-mode: forwards;
-}
-
-@keyframes quizzes-transition {
-    to {
-        margin-top: -55rem;
-    }
-}
-
-.quizzes > h1 {
-    font-family: "inter";
-    font-size: 2rem;
-    color: #DEE5E5;
-}
-
-.quiz-cards {
-    display: flex;
-    flex-direction: row;
-}
-
-.quiz-cards > div {
-    background-color: #0f1629;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    padding: 1rem;
-}
-
-.quiz-cards > div > div {
-    display: flex;
-    flex-direction: row;
-    gap: 1rem;
-}
-
-.quiz-cards > div > p {
-    font-family: "Inter";
-    font-size: 1.5rem;
-    color: #DEE5E5;
-    padding: 0;
-    margin: 0.5rem;
-}
-
-.quiz-cards > div > div > img {
-    max-width: 12rem;
-    width: auto;
-    height: auto;
-}
-
-.transition-wrapper-1 {
-    display: flex;
-    justify-content: end;
-    max-height: 1rem;
-}
-
-.section-transition-1 {
-    bottom: 0;
-    background-image: linear-gradient(rgb(50 50 50 / 0), rgb(0 0 0), rgb(0 0 0), rgb(51 71 126 / 0));
-    height: 50rem;
-    animation: transition linear;
-    animation-timeline: scroll();
-    animation-range: 10% 90%;
-    animation-fill-mode: forwards;
-    padding-top: 15rem;
-    padding-bottom: 15rem;
-}
-
-@keyframes transition {
-    to {
-        translate: 0rem -80rem;
-    }
 }
 
 .hello {
