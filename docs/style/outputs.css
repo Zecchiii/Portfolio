@@ -92,7 +92,7 @@ body {
     font-weight: normal;
 }
 
-.quiz-container > div {
+.quiz-container > div, .exam-container > div {
     padding-inline: 2rem;
 }
 
